@@ -12,6 +12,8 @@ The original Orca allowed direct control of pretty much every parameter. Orca's 
 
 First off, you don't need to use 4 voices with it. It'll work just fine with a single sound source. Add it to your patch, then patch `Note CV 1` output to `1 V/Oct` input of your oscillator and `Note Gate 1` output to your envelope gate input (assuming you have a typical patch of oscillator / VCA / envelope). Tweak the knobs and listen. That's it!
 
+If you're getting atonal results or if the pitch range seems big - you are probably using Mod CVs instead of Notes CVs - pitch CVs is the group on the right. The left group has a 0..10V range and is more suitable for modulation.
+
 ### Scales
 
 Orca's heart will only use currently enabled notes. There are two scales available, A and B, with the active one indicated by LEDs. You can switch between them at any point, and there is a corresponding input that will switch between scales upon receiving a trigger. A fun thing to do is to use the `Reset` output to switch between scales!
