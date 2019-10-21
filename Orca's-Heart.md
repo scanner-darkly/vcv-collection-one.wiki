@@ -2,6 +2,8 @@
 
 ## Orca's Heart
 
+![diagram](https://github.com/scanner-darkly/vcv-collection-one/blob/master/doc/oh_diagram.jpg)
+
 Orca's Heart is a quad algorithmic polyrhythmic sequence generator based on [Orca](https://github.com/scanner-darkly/monome-mods/wiki/Orca), the alternative firmware for the monome white whale module.
 
 Might sound complicated but what it basically does is generate up to 4 sequences (CV/gate), 4 modulation CVs and 4 gates. It uses the same principle as the original Orca - combining 4 clocks running on different divisions of the main clock to generate notes. This can result in surprisingly complex and expressive sequences, especially when you change various underlying parameters.
