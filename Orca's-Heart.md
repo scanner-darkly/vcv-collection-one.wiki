@@ -65,7 +65,7 @@ And now that you tried it and made it to here, go ahead and use it with 4 voices
 #### Sequence too busy?
 
 If you're getting a sequence that seems too busy, try one of the following:
-- increase `Speed` parameter or plug some modulation into the `Speed` input
+- increase `Space` parameter or plug some modulation into the `Space` input
 - remove some of the notes, or if you're using one scale, copy it to the other scale, remove some notes there, and use one of the gate outputs to switch between scales
 - clock it from a trigger sequencer and only have gates on some of the steps
 
