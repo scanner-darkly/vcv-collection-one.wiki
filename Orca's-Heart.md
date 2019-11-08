@@ -16,6 +16,8 @@ First off, you don't need to use 4 voices with it. It'll work just fine with a s
 
 _If you're getting atonal results or if the pitch range seems big - you are probably using Mod CVs instead of Notes CVs - pitch CVs is the group on the right. The left group has a 0..10V range and is more suitable for modulation._
 
+If you're not getting something you like, check out the [Tips & Tricks](#tips--tricks) section below!
+
 ### Scales
 
 Orca's heart will only use currently enabled notes. There are two scales available, A and B, with the active one indicated by LEDs. You can switch between them at any point, and there is a corresponding input that will switch between scales upon receiving a trigger. A fun thing to do is to use the `Reset` output to switch between scales!
@@ -57,3 +59,18 @@ A good way to experiment is modulating just one parameter at a time. Try pluggin
 ### Four Voices
 
 And now that you tried it and made it to here, go ahead and use it with 4 voices. You know you want to! OH was designed to create 4 sequences that compliment each other and combine in interesting ways.
+
+### Tips & Tricks
+
+#### Sequence too busy?
+
+If you're getting a sequence that seems too busy, try one of the following:
+- increase `Speed` parameter or plug some modulation into the `Speed` input
+- remove some of the notes, or if you're using one scale, copy it to the other scale, remove some notes there, and use one of the gate outputs to switch between scales
+- clock it from a trigger sequencer and only have gates on some of the steps
+
+#### Sequence too random?
+
+It can be tempting to throw a lot of modulation at it (and indeed it loves modulation, especially being self patched) but at some point you might get something that sounds like a random voltage put through a quantizer. Try removing some modulations and see if it sounds better. If you're using external mod sources like an LFO, set it to a slower speed (a slow LFO into `Shift` input, for instance, can make for really nice variations).
+
+Alternatively, start with no modulations and add them one by one. A good way to experiment with this is to use a patch matrix (such as [Strum's Patch Matrix](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Patch-Matrix)) or even a matrix mixer (such as [Bogaudio's Matrix 88](https://github.com/bogaudio/BogaudioModules/blob/master/README.md#matrix88)). Patch various OH outputs into matrix inputs and patch matrix outputs into OH inputs.
